@@ -1,0 +1,834 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blake Morse — Communications, public relations and media production portfolio.">
+  <title>Blake Morse | Communications Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --background: #f8f7f4;
+      --surface: #ffffff;
+      --text: #20201e;
+      --muted: #77756f;
+      --accent: #8b6e50;
+      --border: #e5e2dc;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 88%);
+      margin: 0 auto;
+    }
+
+    /* Navigation */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(248,247,244,.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      font-size: .85rem;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      transition: color .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font: inherit;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+
+    .hero {
+      padding: 105px 0 100px;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      align-items: center;
+      gap: 65px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      margin-bottom: 22px;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(3.5rem, 7vw, 6.3rem);
+      letter-spacing: -3px;
+      margin-bottom: 25px;
+    }
+
+    .hero-description {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 520px;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--text);
+      color: white;
+      padding: 13px 23px;
+      font-size: .85rem;
+      font-weight: 600;
+      transition: background .2s, transform .2s;
+    }
+
+    .button:hover {
+      background: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .button-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--text);
+      margin-left: 10px;
+    }
+
+    .button-outline:hover {
+      color: white;
+    }
+
+    .hero-photo {
+      min-height: 440px;
+      background: #e5e0d7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .portrait-placeholder {
+      text-align: center;
+      padding: 30px;
+      color: #777168;
+    }
+
+    .portrait-placeholder span {
+      display: block;
+      font-family: var(--serif);
+      font-size: 5rem;
+      line-height: 1;
+      margin-bottom: 15px;
+      color: #aaa195;
+    }
+
+    .portrait-placeholder p {
+      font-size: .8rem;
+    }
+
+    /* General sections */
+
+    section {
+      padding: 95px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 30px;
+      margin-bottom: 48px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(2.5rem, 5vw, 3.6rem);
+      letter-spacing: -1.5px;
+    }
+
+    .section-note {
+      color: var(--muted);
+      font-size: .9rem;
+      max-width: 300px;
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 75px;
+    }
+
+    .about-copy {
+      font-size: 1.05rem;
+      color: #55534e;
+    }
+
+    .about-copy p + p {
+      margin-top: 20px;
+    }
+
+    .values {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .value {
+      border-top: 1px solid var(--border);
+      padding-top: 15px;
+    }
+
+    .value h3 {
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+    }
+
+    .value p {
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    /* Experience */
+
+    .experience-item {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 50px;
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .experience-date {
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    .experience-content h3 {
+      font-size: 1.6rem;
+      margin-bottom: 5px;
+    }
+
+    .experience-content .organization {
+      color: var(--accent);
+      font-size: .9rem;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .experience-content p,
+    .experience-content li {
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .experience-content ul {
+      padding-left: 20px;
+      margin-top: 12px;
+    }
+
+    /* Projects */
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 35px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0,0,0,.06);
+    }
+
+    .project-image {
+      aspect-ratio: 16 / 9;
+      background: #e8e4dc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #918a7e;
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      overflow: hidden;
+    }
+
+    .project-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .project-info {
+      padding: 25px;
+    }
+
+    .project-category {
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: .68rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .project-info h3 {
+      font-size: 1.65rem;
+      margin-bottom: 12px;
+    }
+
+    .project-info p {
+      color: var(--muted);
+      font-size: .9rem;
+      margin-bottom: 20px;
+    }
+
+    .project-link {
+      font-size: .82rem;
+      font-weight: 700;
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 3px;
+    }
+
+    /* Resume */
+
+    .resume-box {
+      background: #eeece6;
+      padding: 55px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .resume-box h2 {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+
+    .resume-box p {
+      color: var(--muted);
+      max-width: 500px;
+    }
+
+    /* Contact */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 70px;
+    }
+
+    .contact-heading {
+      font-size: clamp(3rem, 6vw, 5rem);
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+    }
+
+    .contact-copy {
+      color: var(--muted);
+      max-width: 450px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      justify-content: center;
+    }
+
+    .contact-detail span {
+      display: block;
+      color: var(--muted);
+      font-size: .72rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 5px;
+    }
+
+    .contact-detail a {
+      font-size: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 5px;
+    }
+
+    /* Footer */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: .8rem;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* Mobile */
+
+    @media (max-width: 760px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        padding: 25px 6%;
+        background: var(--background);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 75px 0;
+        gap: 40px;
+      }
+
+      .hero-photo {
+        min-height: 350px;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .section-heading {
+        display: block;
+      }
+
+      .section-note {
+        margin-top: 15px;
+      }
+
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .experience-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .resume-box {
+        padding: 35px 25px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .button-outline {
+        margin: 12px 0 0;
+      }
+
+      .footer-content {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">Blake Morse.</a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation"
+        aria-expanded="false" onclick="toggleMenu()">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <div class="container hero" id="home">
+      <div>
+        <p class="eyebrow">Communications · Public Relations · Media</p>
+        <h1>Blake<br>Morse.</h1>
+        <p class="hero-description">
+          I’m a communications student and media producer interested
+          in the stories, strategies and ideas that connect people.
+        </p>
+        <a href="#projects" class="button">Explore my work ↗</a>
+        <a href="#contact" class="button button-outline">Get in touch</a>
+      </div>
+
+      <div class="hero-photo">
+        <!-- Replace this placeholder with your professional photo later. -->
+        <div class="portrait-placeholder">
+          <span>BM</span>
+          <p>Your professional photograph goes here</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / About me</p>
+            <h2>A little about<br>who I am.</h2>
+          </div>
+          <p class="section-note">
+            A communicator interested in thoughtful storytelling
+            and meaningful connections.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I'm Blake Morse, a public relations and communications
+              student at Brigham Young University. My interests
+              center on storytelling, media production and the ways
+              organizations build relationships with their audiences.
+            </p>
+            <p>
+              Through my work with BYU Broadcasting and my academic
+              projects, I've developed experience in content creation,
+              production, audience engagement and strategic communication.
+            </p>
+            <p>
+              I'm always looking for opportunities to learn, create
+              and contribute to work that makes a difference.
+            </p>
+          </div>
+
+          <div class="values">
+            <div class="value">
+              <h3>Storytelling</h3>
+              <p>Finding compelling ways to communicate ideas and experiences.</p>
+            </div>
+            <div class="value">
+              <h3>Strategy</h3>
+              <p>Connecting communication goals with audience needs.</p>
+            </div>
+            <div class="value">
+              <h3>Creativity</h3>
+              <p>Developing thoughtful content across different media.</p>
+            </div>
+            <div class="value">
+              <h3>Connection</h3>
+              <p>Building relationships through effective communication.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / Experience</p>
+            <h2>Where I've<br>made an impact.</h2>
+          </div>
+          <p class="section-note">
+            Professional experience, production work and continued growth.
+          </p>
+        </div>
+
+        <div class="experience-item">
+          <div class="experience-date">BYU Broadcasting</div>
+          <div class="experience-content">
+            <h3>Producer</h3>
+            <p class="organization">Brigham Young University</p>
+            <p>
+              Contribute to the production of digital and broadcast
+              content across multiple programs, with responsibilities
+              spanning research, storytelling and audience engagement.
+            </p>
+            <ul>
+              <li>Develop episode titles, descriptions and promotional materials.</li>
+              <li>Coordinate guest research and interview preparation.</li>
+              <li>Produce and edit short-form content for digital platforms.</li>
+              <li>Support production workflows across multiple shows.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="experience-item">
+          <div class="experience-date">Brigham Young University</div>
+          <div class="experience-content">
+            <h3>Public Relations & Communications Student</h3>
+            <p class="organization">BYU</p>
+            <p>
+              Study strategic communication, media, public relations
+              and the role of storytelling in shaping public understanding.
+              Apply classroom concepts through research, writing and
+              collaborative projects.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / Selected work</p>
+            <h2>Projects &<br>creative work.</h2>
+          </div>
+          <p class="section-note">
+            A collection of production work, communication projects
+            and creative assignments.
+          </p>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card">
+            <div class="project-image">The Lisa Show</div>
+            <div class="project-info">
+              <p class="project-category">Broadcast Production</p>
+              <h3>The Lisa Show</h3>
+              <p>
+                Podcast and broadcast production, including guest
+                research, episode development, promotional copy
+                and digital content.
+              </p>
+              <a href="#contact" class="project-link">Request project details ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">Digital Content</div>
+            <div class="project-info">
+              <p class="project-category">Social Media</p>
+              <h3>Short-Form Video</h3>
+              <p>
+                Creating and developing short-form video content
+                designed to extend audience engagement and reach
+                across digital platforms.
+              </p>
+              <a href="#contact" class="project-link">Request project details ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">Strategic Communication</div>
+            <div class="project-info">
+              <p class="project-category">Public Relations</p>
+              <h3>PR & Campaign Projects</h3>
+              <p>
+                Academic and applied communication projects involving
+                audience research, messaging, media strategy and
+                public relations writing.
+              </p>
+              <a href="#contact" class="project-link">Request project details ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">Creative Work</div>
+            <div class="project-info">
+              <p class="project-category">Writing & Media</p>
+              <h3>Writing & Editorial Work</h3>
+              <p>
+                Selected writing, editorial and multimedia projects
+                exploring how thoughtful communication can inform
+                and connect audiences.
+              </p>
+              <a href="#contact" class="project-link">Request project details ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume">
+      <div class="container">
+        <div class="resume-box">
+          <div>
+            <p class="eyebrow">04 / Resume</p>
+            <h2>Let's talk about<br>what I can bring.</h2>
+            <p>
+              For a more detailed look at my education, professional
+              experience and skills, download my resume.
+            </p>
+          </div>
+
+          <!-- Add your PDF to the repository using this exact filename. -->
+          <a href="Blake-Morse-Resume.pdf" class="button" download>
+            Download resume ↓
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <p class="eyebrow">05 / Contact</p>
+            <h2 class="contact-heading">Let's start<br>a conversation.</h2>
+            <p class="contact-copy">
+              Interested in working together, discussing an opportunity
+              or learning more about my work? I'd love to hear from you.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span>Email</span>
+              <a href="mailto:YOUR-EMAIL@example.com">
+                YOUR-EMAIL@example.com
+              </a>
+            </div>
+            <div class="contact-detail">
+              <span>LinkedIn</span>
+              <a href="https://www.linkedin.com/" target="_blank"
+                rel="noopener noreferrer">
+                Connect with me ↗
+              </a>
+            </div>
+            <div class="contact-detail">
+              <span>Location</span>
+              <p>Provo, Utah</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Blake Morse. All rights reserved.</p>
+      <p>Built with purpose and a little bit of code.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("navLinks");
+      const button = document.querySelector(".menu-toggle");
+      const isOpen = menu.classList.toggle("open");
+      button.setAttribute("aria-expanded", isOpen);
+    }
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("open");
+        document.querySelector(".menu-toggle")
+          .setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
