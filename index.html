@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -170,30 +169,17 @@
     .hero-photo {
       min-height: 440px;
       background: #e5e0d7;
-      display: flex;
-      align-items: center;
-      justify-content: center;
       position: relative;
       overflow: hidden;
     }
 
-    .portrait-placeholder {
-      text-align: center;
-      padding: 30px;
-      color: #777168;
-    }
-
-    .portrait-placeholder span {
-      display: block;
-      font-family: var(--serif);
-      font-size: 5rem;
-      line-height: 1;
-      margin-bottom: 15px;
-      color: #aaa195;
-    }
-
-    .portrait-placeholder p {
-      font-size: .8rem;
+    .hero-photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 35%;
     }
 
     /* General sections */
@@ -329,10 +315,19 @@
       overflow: hidden;
     }
 
-    .project-image img {
+    .project-image img,
+    .project-image iframe {
+      display: block;
       width: 100%;
       height: 100%;
+    }
+
+    .project-image img {
       object-fit: cover;
+    }
+
+    .project-image iframe {
+      border: 0;
     }
 
     .project-info {
@@ -557,11 +552,7 @@
       </div>
 
       <div class="hero-photo">
-        <!-- Replace this placeholder with your professional photo later. -->
-        <div class="portrait-placeholder">
-          <span>BM</span>
-          <p>Your professional photograph goes here</p>
-        </div>
+        <img src="YANU5221.JPG" alt="Portrait of Blake Morse">
       </div>
     </div>
 
@@ -655,7 +646,7 @@
         <div class="experience-item">
           <div class="experience-date">Brigham Young University</div>
           <div class="experience-content">
-            <h3>Public Relations & Communications Student</h3>
+            <h3>Public Relations &amp; Communications Student</h3>
             <p class="organization">BYU</p>
             <p>
               Study strategic communication, media, public relations
@@ -674,7 +665,7 @@
         <div class="section-heading">
           <div>
             <p class="eyebrow">03 / Selected work</p>
-            <h2>Projects &<br>creative work.</h2>
+            <h2>Projects &amp;<br>creative work.</h2>
           </div>
           <p class="section-note">
             A collection of production work, communication projects
@@ -684,53 +675,167 @@
 
         <div class="project-grid">
 
+          <!-- Class assignment 1 -->
           <article class="project-card">
-  <div class="project-image">Media Pitch</div>
-  <div class="project-info">
-    <p class="project-category">Public Relations</p>
-    <h3>Email Pitch</h3>
-    <p>A media pitch developed to connect a research story with a relevant reporter and audience.</p>
-    <a class="project-link" href="documents/email-pitch.pdf.pdf" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
-    &nbsp;&nbsp;
-    <a class="project-link" href="documents/email-pitch.pdf.pdf" download>Download PDF ↓</a>
-  </div>
-</article>
+            <div class="project-image">Media Pitch</div>
+            <div class="project-info">
+              <p class="project-category">Public Relations</p>
+              <h3>Email Pitch</h3>
+              <p>
+                A media pitch developed to connect a research story
+                with a relevant reporter and audience.
+              </p>
+              <a class="project-link" href="documents/email-pitch.pdf.pdf"
+                target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+              &nbsp;&nbsp;
+              <a class="project-link" href="documents/email-pitch.pdf.pdf"
+                download>Download PDF ↓</a>
+            </div>
+          </article>
 
-<article class="project-card">
-  <div class="project-image">Feature Story</div>
-  <div class="project-info">
-    <p class="project-category">Journalism</p>
-    <h3>Sports and Storytelling</h3>
-    <p>A feature story about the narratives that make sports meaningful to fans.</p>
-    <a class="project-link" href="documents/feature-story.pdf.pdf" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
-    &nbsp;&nbsp;
-    <a class="project-link" href="documents/feature-story.pdf.pdf" download>Download PDF ↓</a>
-  </div>
-</article>
+          <!-- Class assignment 2 -->
+          <article class="project-card">
+            <div class="project-image">Feature Story</div>
+            <div class="project-info">
+              <p class="project-category">Journalism</p>
+              <h3>Sports and Storytelling</h3>
+              <p>
+                A feature story about the narratives that make sports
+                meaningful to fans.
+              </p>
+              <a class="project-link" href="documents/feature-story.pdf.pdf"
+                target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+              &nbsp;&nbsp;
+              <a class="project-link" href="documents/feature-story.pdf.pdf"
+                download>Download PDF ↓</a>
+            </div>
+          </article>
 
-<article class="project-card">
-  <div class="project-image">News Release</div>
-  <div class="project-info">
-    <p class="project-category">Public Relations Writing</p>
-    <h3>BYU Forum News Release</h3>
-    <p>An announcement news release prepared for a BYU forum.</p>
-    <a class="project-link" href="documents/news-release.pdf.pdf" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
-    &nbsp;&nbsp;
-    <a class="project-link" href="documents/news-release.pdf.pdf" download>Download PDF ↓</a>
-  </div>
-</article>
+          <!-- Class assignment 3 -->
+          <article class="project-card">
+            <div class="project-image">News Release</div>
+            <div class="project-info">
+              <p class="project-category">Public Relations Writing</p>
+              <h3>BYU Forum News Release</h3>
+              <p>
+                An announcement news release prepared for a BYU forum.
+              </p>
+              <a class="project-link" href="documents/news-release.pdf.pdf"
+                target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+              &nbsp;&nbsp;
+              <a class="project-link" href="documents/news-release.pdf.pdf"
+                download>Download PDF ↓</a>
+            </div>
+          </article>
 
-<article class="project-card">
-  <div class="project-image">Opinion Writing</div>
-  <div class="project-info">
-    <p class="project-category">Writing</p>
-    <h3>Op-Ed</h3>
-    <p>A selected opinion piece written for a public audience.</p>
-    <a class="project-link" href="documents/op-ed.pdf.pdf" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
-    &nbsp;&nbsp;
-    <a class="project-link" href="documents/op-ed.pdf.pdf" download>Download PDF ↓</a>
-  </div>
-</article>
+          <!-- Class assignment 4 -->
+          <article class="project-card">
+            <div class="project-image">Opinion Writing</div>
+            <div class="project-info">
+              <p class="project-category">Writing</p>
+              <h3>Op-Ed</h3>
+              <p>
+                A selected opinion piece written for a public audience.
+              </p>
+              <a class="project-link" href="documents/op-ed.pdf.pdf"
+                target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+              &nbsp;&nbsp;
+              <a class="project-link" href="documents/op-ed.pdf.pdf"
+                download>Download PDF ↓</a>
+            </div>
+          </article>
+
+          <!-- BYU Broadcasting sample 1 -->
+          <article class="project-card">
+            <div class="project-image">
+              <iframe
+                src="https://www.youtube.com/embed/MVD9DYFLp4g"
+                title="The Lisa Show episode featuring Chad Lewis"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="project-info">
+              <p class="project-category">Lead Producer · BYU Broadcasting</p>
+              <h3>The Lisa Show: Chad Lewis</h3>
+              <p>
+                Served as lead producer for an episode featuring former
+                professional football player Chad Lewis. Oversaw episode
+                development and production from initial planning through
+                final delivery, collaborating with the host and production
+                team on a conversation about personal growth, humor and
+                surrounding yourself with greatness. This work strengthened
+                my skills in content development, project management, team
+                collaboration and multimedia production.
+              </p>
+              <a class="project-link"
+                href="https://www.youtube.com/watch?v=MVD9DYFLp4g"
+                target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+            </div>
+          </article>
+
+          <!-- BYU Broadcasting sample 2 -->
+          <article class="project-card">
+            <div class="project-image">
+              <iframe
+                src="https://www.youtube.com/embed/Ar2WJe48Cak"
+                title="The Lisa Show episode featuring Rainn Wilson"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="project-info">
+              <p class="project-category">Producer · BYU Broadcasting</p>
+              <h3>The Lisa Show: Rainn Wilson</h3>
+              <p>
+                Served as producer for an episode featuring actor, author
+                and producer Rainn Wilson. Helped oversee episode development
+                and production from initial planning through final delivery.
+                The conversation explored Wilson's perspectives on
+                spirituality, purpose and living a more soulful, meaningful
+                life. This work strengthened my skills in content development,
+                project management, interview production, team collaboration
+                and multimedia storytelling.
+              </p>
+              <a class="project-link"
+                href="https://www.youtube.com/watch?v=Ar2WJe48Cak"
+                target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+            </div>
+          </article>
+
+          <!-- BYU Broadcasting sample 3 -->
+          <article class="project-card">
+            <div class="project-image">
+              <iframe
+                src="https://www.youtube.com/embed/LHcidSZk0jg"
+                title="The Lisa Show episode featuring Hank Smith"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="project-info">
+              <p class="project-category">Producer · BYU Broadcasting</p>
+              <h3>The Lisa Show: Hank Smith</h3>
+              <p>
+                Served as producer for a record-breaking episode featuring
+                author and speaker Hank Smith. Helped oversee episode
+                development and production from initial planning through
+                final delivery. The episode explored genuine happiness,
+                navigating difficult emotions and a healthier perspective
+                on positivity. It became one of the show's standout
+                performers and was later brought back for a special
+                re-release.
+              </p>
+              <a class="project-link"
+                href="https://www.youtube.com/watch?v=LHcidSZk0jg"
+                target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+            </div>
+          </article>
+
+        </div>
       </div>
     </section>
 
@@ -747,8 +852,8 @@
             </p>
           </div>
 
-          <!-- Add your PDF to the repository using this exact filename. -->
-          <a href="documents/Blake-Morse-Resume.pdf.pdf" class="button" download>
+          <a href="documents/Blake-Morse-Resume.pdf.pdf"
+            class="button" download>
             Download resume ↓
           </a>
         </div>
@@ -777,9 +882,9 @@
             </div>
             <div class="contact-detail">
               <span>LinkedIn</span>
-              <a href="https://www.linkedin.com/" target="_blank"
-                rel="noopener noreferrer">
-                Connect with me ↗
+              <a href="https://www.linkedin.com/in/blake-morse/"
+                target="_blank" rel="noopener noreferrer">
+                View my LinkedIn profile ↗
               </a>
             </div>
             <div class="contact-detail">
